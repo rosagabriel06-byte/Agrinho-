@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <base target="_top">
+    <meta charset="UTF-8">
+    <title>Agro Forte - Futuro Sustentável</title>
+
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+  <body>
+
+    <header class="header">
+      <h1>🌱 Agro Forte</h1>
+      <p>Futuro sustentável começa no campo</p>
+    </header>
+
+    <section class="hero">
+      <h2>Produzindo hoje, cuidando do amanhã</h2>
+      <p>
+        Tecnologia, inovação e sustentabilidade para transformar o agronegócio.
+      </p>
+
+      <button onclick="acao()">Explorar soluções</button>
+    </section>
+
+    <section class="info">
+      <div class="box">
+        <h3>🚜 Produção Inteligente</h3>
+        <p>Uso de dados e automação no campo para mais eficiência.</p>
+      </div>
+
+      <div class="box">
+        <h3>🌎 Sustentabilidade</h3>
+        <p>Produção com respeito ao meio ambiente e recursos naturais.</p>
+      </div>
+
+      <div class="box">
+        <h3>📡 Tecnologia Rural</h3>
+        <p>Drones, sensores e IA aplicados no agronegócio moderno.</p>
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2026 Agro Forte - Todos os direitos reservados</p>
+    </footer>
+
+    <script>
+      function acao() {
+        google.script.run.withSuccessHandler(function(res){
+          alert(res);
+        }).mensagem();
+      }
+    </script>
+
+  </body>
+</html>

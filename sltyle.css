@@ -1,0 +1,72 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #071a12;
+  color: #e8f5e9;
+}
+
+/* HEADER */
+.header {
+  text-align: center;
+  padding: 50px;
+  background: linear-gradient(90deg, #1b5e20, #00c853);
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 40px;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.hero h2 {
+  font-size: 28px;
+  color: #00e676;
+}
+
+.hero button {
+  margin-top: 15px;
+  padding: 12px 25px;
+  border: none;
+  background: #00c853;
+  color: white;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.hero button:hover {
+  background: #00e676;
+  transform: scale(1.05);
+}
+
+/* CARDS */
+.info {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding: 40px;
+}
+
+.box {
+  background: #0f2d1f;
+  border: 1px solid #00c853;
+  padding: 20px;
+  width: 250px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #04110b;
+  font-size: 14px;
+}
